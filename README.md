@@ -1,111 +1,41 @@
-# 👋 Hi, I'm Arsham
+## Selected work
 
-### Python Developer | Data Analyst | Machine Learning Enthusiast
+<div align="center">
 
-I am passionate about transforming raw data into meaningful insights through Python, data analysis, and machine learning. I enjoy building practical projects, exploring datasets, and continuously improving my programming skills.
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=arrshxm"><img src="https://www.gitskins.com/api/section/hero?username=arrshxm&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83939463%3Fv%3D4" alt="arrshxm hero visual" /></a>
+</p>
 
----
+<p><b>Freelance developer or consultant</b></p>
 
-## 🚀 About Me
+</div>
 
-* 🐍 Python Developer
-* 📊 Data Analyst
-* 📈 Learning Machine Learning & AI
-* 💻 Passionate about solving real-world problems with data
-* 🌱 Continuously learning and building new projects
+## The idea behind the work
 
----
+> Python 🐍 | Data Analytics 📊 | SQL
+Learning. Building. Improving.
 
-## 🛠 Tech Stack
+- 👥 **3** followers · **2** following
 
-### Programming Languages
+*Small, useful work over vague claims.*
 
-* Python
-* SQL
+## Case studies
 
-### Data Analysis
+<table>
+<tr><td width="32%"><b><a href="https://github.com/arrshxm/music-data-analysis">music-data-analysis</a></b></td><td>Exploratory Data Analysis on a music lifestyle dataset using Python, Pandas, and Matplotlib.<br/><sub>Jupyter Notebook · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/arrshxm/arrshxm">arrshxm</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
+</table>
 
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
+## Creative toolkit
 
-### Machine Learning
+`Jupyter Notebook`
 
-* Scikit-learn *(Currently Learning)*
+## Make something memorable
 
-### Tools & Technologies
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=arrshxm&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F83939463%3Fv%3D4" alt="arrshxm social visual" />
+</p>
 
-* Git
-* GitHub
-* Jupyter Notebook
-* Visual Studio Code
+<a href="https://github.com/arrshxm">GitHub</a>
 
----
-
-## 📚 Currently Learning
-
-* Machine Learning
-* Data Visualization
-* Feature Engineering
-* Model Evaluation
-* Git & GitHub Best Practices
-
----
-
-## 📂 Featured Projects
-
-### 🎵 Music Lifestyle Data Analysis
-
-Analyzed a music lifestyle dataset using Python to discover patterns between music habits, happiness, stress levels, income, and lifestyle.
-
-**Technologies**
-
-* Python
-* Pandas
-* Matplotlib
-
----
-
-### 🚀 Upcoming Projects
-
-* Titanic Data Analysis
-* Netflix Data Analysis
-* House Price Prediction
-* Customer Segmentation
-* Sales Dashboard
-* Exploratory Data Analysis Projects
-
----
-
-## 🎯 Goals for 2026
-
-* Build 20+ professional Data Analysis projects
-* Master Machine Learning fundamentals
-* Contribute to Open Source
-* Create clean and well-documented repositories
-* Land a Data Analyst / Python Developer role
-
----
-
-## 📊 GitHub Stats
-
-> GitHub automatically displays contribution statistics after you become active on the platform.
-
----
-
-## 📫 Connect With Me
-
-* GitHub: https://github.com/arrshxm
-* Telegram: https://t.me/arsham_shr
-
----
-
-## 💡 Quote
-
-> "Every dataset tells a story. My goal is to uncover it."
-
----
-
-⭐ Thank you for visiting my profile.
-Feel free to explore my repositories and follow my journey in Python, Data Analysis, and Machine Learning.
+<p align="center"><sub>Arsham Sharifirad · Creative portfolio generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=arrshxm">GitSkins</a></sub></p>
